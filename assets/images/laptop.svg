@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" width="320" height="220" role="img" aria-label="Ilustrasi laptop dengan ikon database di layar">
+<ellipse cx="160" cy="204" rx="140" ry="9" fill="#000" opacity=".18"/>
+<rect x="52" y="18" width="216" height="142" rx="10" fill="#292326" stroke="#A66B70" stroke-width="2"/>
+<rect x="62" y="28" width="196" height="122" rx="5" fill="#3B2E34"/>
+<g stroke="#C6A77B" stroke-width="1.6"><path d="M130 66v52a30 10 0 0 0 60 0V66z" fill="#512B36"/><ellipse cx="160" cy="66" rx="30" ry="10" fill="#7A4452"/><path d="M130 83a30 10 0 0 0 60 0M130 100a30 10 0 0 0 60 0" fill="none"/></g>
+<g stroke="#A66B70" stroke-width="3" stroke-linecap="round"><path d="M78 44h28M78 56h18M214 44h28M224 56h18"/></g>
+<path d="M22 164h276l-18 28H40z" fill="#E9DFD2"/><rect x="132" y="164" width="56" height="6" rx="3" fill="#C6A77B"/>
+</svg>

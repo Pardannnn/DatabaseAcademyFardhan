@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 240" width="260" height="240" role="img" aria-label="Ilustrasi papan catatan berisi daftar centang kuis">
+<ellipse cx="130" cy="228" rx="90" ry="8" fill="#000" opacity=".18"/>
+<rect x="40" y="26" width="180" height="196" rx="14" fill="#F6EFE6" stroke="#C6A77B" stroke-width="2"/>
+<rect x="88" y="12" width="84" height="32" rx="9" fill="#A66B70"/><rect x="108" y="6" width="44" height="16" rx="8" fill="#C6A77B"/>
+<g fill="none" stroke="#A66B70" stroke-width="2"><rect x="62" y="66" width="22" height="22" rx="5"/><rect x="62" y="108" width="22" height="22" rx="5"/><rect x="62" y="150" width="22" height="22" rx="5"/></g>
+<g fill="none" stroke="#512B36" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M67 77l5 5 9-11"/><path d="M67 119l5 5 9-11"/></g>
+<g stroke="#C6A77B" stroke-width="4" stroke-linecap="round"><path d="M98 77h96M98 119h96M98 161h70M98 187h50" opacity=".9"/></g>
+</svg>

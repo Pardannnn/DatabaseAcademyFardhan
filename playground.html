@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Playground — DB. Database Learning Platform</title>
+<meta name="description" content="Playground interaktif DB.: Table Viewer, Key Explorer, Relationship Visualizer, dan SQL Query Simulator. Semua berjalan sebagai simulasi JavaScript.">
+<meta name="theme-color" content="#512B36">
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&amp;family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container nav">
+    <a class="logo" href="index.html" aria-label="DB. — Home">DB.</a>
+    <nav class="nav-menu" id="primary-nav" aria-label="Primary">
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li><li><a href="materials.html">Learn</a></li><li><a href="playground.html" aria-current="page">Playground</a></li><li><a href="quiz.html">Quiz</a></li><li><a href="about.html">About</a></li>
+        <li class="nav-cta-li"><a class="btn" href="materials.html#module-1">Get Started</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" type="button" data-search-open aria-label="Search"><img src="assets/icons/search.svg" alt="" width="18" height="18"></button>
+      <a class="btn btn-sm nav-cta" href="materials.html#module-1">Get Started</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+
+<div class="container">
+  <section class="page-hero" aria-labelledby="pg-hero-title">
+    <div>
+      <span class="eyebrow">INTERACTIVE PLAYGROUND</span>
+      <h1 id="pg-hero-title">Practice. Experiment. Learn Better.</h1>
+      <p>Coba berbagai simulasi database untuk memahami konsep secara langsung. Semua simulasi berjalan di browser dengan JavaScript, bukan database server sungguhan.</p>
+    </div>
+    <img src="assets/images/laptop.svg" alt="Ilustrasi laptop dengan ikon database di layar" width="320" height="220">
+  </section>
+</div>
+
+<section class="container section" aria-labelledby="tools-title">
+  <h2 id="tools-title" class="sr-only">Playground tools</h2>
+  <div class="tool-grid" role="tablist" aria-label="Playground tools">
+    <button class="tool-card" role="tab" id="tab-table-viewer" data-tool="table-viewer" aria-controls="panel-table-viewer" aria-selected="false" type="button"><img src="assets/icons/tool-table.svg" alt="" width="86" height="86"><span><span class="tool-title">Table Viewer</span><span class="tool-desc">Lihat contoh tabel dan pahami strukturnya.</span><span class="open">Open Tool →</span></span></button>
+    <button class="tool-card" role="tab" id="tab-key-explorer" data-tool="key-explorer" aria-controls="panel-key-explorer" aria-selected="false" type="button"><img src="assets/icons/tool-key.svg" alt="" width="86" height="86"><span><span class="tool-title">Key Explorer</span><span class="tool-desc">Pelajari Primary Key dan Foreign Key.</span><span class="open">Open Tool →</span></span></button>
+    <button class="tool-card" role="tab" id="tab-relationship-visualizer" data-tool="relationship-visualizer" aria-controls="panel-relationship-visualizer" aria-selected="false" type="button"><img src="assets/icons/tool-relations.svg" alt="" width="86" height="86"><span><span class="tool-title">Relationship Visualizer</span><span class="tool-desc">Lihat hubungan antartabel melalui diagram.</span><span class="open">Open Tool →</span></span></button>
+    <button class="tool-card" role="tab" id="tab-sql-simulator" data-tool="sql-simulator" aria-controls="panel-sql-simulator" aria-selected="false" type="button"><img src="assets/icons/tool-code.svg" alt="" width="86" height="86"><span><span class="tool-title">SQL Query Simulator</span><span class="tool-desc">Coba perintah SQL dan lihat hasilnya.</span><span class="open">Open Tool →</span></span></button>
+  </div>
+
+  <!-- A. Table Viewer -->
+  <section class="tool-panel" id="panel-table-viewer" role="tabpanel" aria-labelledby="tab-table-viewer" hidden>
+    <header>
+      <h2>Table Viewer</h2>
+      <p>Tabel <code>students</code> menyimpan data siswa. <strong>Field</strong> adalah kolom (jenis data), sedangkan <strong>record</strong> adalah baris (satu data lengkap). Klik nama kolom atau salah satu baris untuk melihat bedanya.</p>
+    </header>
+    <p class="table-caption" id="tv-count"></p>
+    <div class="table-scroll"><table class="data-table" id="tv-table" aria-label="Tabel students"></table></div>
+    <p class="tool-note" id="tv-note" aria-live="polite">Klik nama kolom (field) atau salah satu baris (record) untuk melihat penjelasannya.</p>
+    <form class="form-row" id="tv-form" novalidate>
+      <label class="field">name<input class="input" id="tv-name" type="text" maxlength="30" placeholder="Mis. Fajar" autocomplete="off"></label>
+      <label class="field">class<select class="input" id="tv-class"><option>X RPL</option><option>X TKJ</option><option>X MM</option><option>XI RPL</option></select></label>
+      <label class="field">age<input class="input input-sm" id="tv-age" type="number" min="10" max="25" value="16"></label>
+      <button class="btn" type="submit">Add Record</button>
+      <button class="btn btn-outline" type="button" id="tv-reset">Reset Table</button>
+    </form>
+    <p class="msg" id="tv-msg" aria-live="polite"></p>
+  </section>
+
+  <!-- B. Key Explorer -->
+  <section class="tool-panel" id="panel-key-explorer" role="tabpanel" aria-labelledby="tab-key-explorer" hidden>
+    <header>
+      <h2>Key Explorer</h2>
+      <p><strong>Primary Key (PK)</strong> mengidentifikasi setiap record secara unik. <strong>Foreign Key (FK)</strong> menyimpan nilai PK dari tabel lain sehingga dua tabel bisa terhubung. Pilih mode di bawah, atau klik baris pada tabel <code>students</code>.</p>
+    </header>
+    <div class="chip-row" role="group" aria-label="Mode penjelasan key">
+      <button class="chip" type="button" data-ke-mode="pk" aria-pressed="false">Show Primary Key</button>
+      <button class="chip" type="button" data-ke-mode="fk" aria-pressed="false">Show Foreign Key</button>
+      <button class="chip" type="button" data-ke-mode="link" aria-pressed="false">Show Relationship</button>
+    </div>
+    <div class="tool-cols">
+      <div><p class="table-caption">classes (tabel referensi)</p><div class="table-scroll"><table class="data-table" id="ke-classes" aria-label="Tabel classes"></table></div></div>
+      <div><p class="table-caption">students (menyimpan FK)</p><div class="table-scroll"><table class="data-table" id="ke-students" aria-label="Tabel students"></table></div></div>
+    </div>
+    <p class="tool-note" id="ke-note" aria-live="polite"></p>
+    <form class="form-row" id="ke-form" novalidate>
+      <label class="field">student_id (PK)<input class="input input-md" id="ke-sid" type="number" min="1" value="105"></label>
+      <label class="field">name<input class="input" id="ke-name" type="text" maxlength="30" value="Fajar" autocomplete="off"></label>
+      <label class="field">class_id (FK)<input class="input input-md" id="ke-cid" type="number" min="1" value="2"></label>
+      <button class="btn" type="submit">Test Insert</button>
+      <button class="btn btn-outline" type="button" id="ke-reset">Reset</button>
+    </form>
+    <p class="msg" id="ke-msg" aria-live="polite"></p>
+    <p class="disclaimer">Coba masukkan student_id yang sudah ada (mis. 101) atau class_id yang tidak ada (mis. 9) untuk melihat aturan key bekerja.</p>
+  </section>
+
+  <!-- C. Relationship Visualizer -->
+  <section class="tool-panel" id="panel-relationship-visualizer" role="tabpanel" aria-labelledby="tab-relationship-visualizer" hidden>
+    <header>
+      <h2>Relationship Visualizer</h2>
+      <p>Pilih jenis relasi, lalu arahkan kursor (atau fokus dengan keyboard) ke salah satu record untuk melihat garis hubungannya.</p>
+    </header>
+    <div class="chip-row" role="group" aria-label="Jenis relasi">
+      <button class="chip" type="button" data-rel="one-to-one" aria-pressed="false">One-to-One</button>
+      <button class="chip" type="button" data-rel="one-to-many" aria-pressed="false">One-to-Many</button>
+      <button class="chip" type="button" data-rel="many-to-many" aria-pressed="false">Many-to-Many</button>
+    </div>
+    <div class="rel-layout">
+      <div id="rv-diagram"></div>
+      <dl class="rel-info" id="rv-info"></dl>
+    </div>
+    <div id="rv-junction" hidden>
+      <p class="table-caption mt-md">enrollments (tabel penghubung)</p>
+      <div class="table-scroll narrow"><table class="data-table" id="rv-junction-table" aria-label="Tabel penghubung enrollments"></table></div>
+    </div>
+  </section>
+
+  <!-- D. SQL Query Simulator -->
+  <section class="tool-panel" id="panel-sql-simulator" role="tabpanel" aria-labelledby="tab-sql-simulator" hidden>
+    <header>
+      <h2>SQL Query Simulator</h2>
+      <p>Tulis query sendiri atau pilih contoh, lalu tekan <strong>Run Query</strong>. Tabel yang tersedia: <code>students</code> dengan kolom <code>id</code>, <code>name</code>, <code>class</code>, <code>age</code>.</p>
+    </header>
+    <div class="chip-row" role="group" aria-label="Contoh query">
+      <button class="chip" type="button" data-example="select" aria-pressed="false">SELECT</button>
+      <button class="chip" type="button" data-example="where" aria-pressed="false">WHERE</button>
+      <button class="chip" type="button" data-example="order" aria-pressed="false">ORDER BY</button>
+      <button class="chip" type="button" data-example="insert" aria-pressed="false">INSERT</button>
+      <button class="chip" type="button" data-example="update" aria-pressed="false">UPDATE</button>
+      <button class="chip" type="button" data-example="delete" aria-pressed="false">DELETE</button>
+    </div>
+    <div class="sql-window">
+      <div class="window-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+      <label class="sr-only" for="sql-input">SQL query</label>
+      <textarea class="sql-input" id="sql-input" spellcheck="false" rows="3">SELECT * FROM students;</textarea>
+      <div class="sql-bar">
+        <span class="hint">Tekan Ctrl/Cmd + Enter untuk menjalankan</span>
+        <span><button class="btn btn-outline btn-sm" type="button" id="sql-reset">Reset Data</button> <button class="btn btn-sm" type="button" id="sql-run">Run Query</button></span>
+      </div>
+    </div>
+    <p class="msg" id="sql-msg" aria-live="polite"></p>
+    <div data-result-wrap>
+      <p class="table-caption mt-md">Hasil query</p>
+      <div class="table-scroll"><table class="data-table" id="sql-result" aria-label="Hasil query"></table></div>
+    </div>
+    <p class="table-caption mt-md">Isi tabel students saat ini</p>
+    <div class="table-scroll"><table class="data-table" id="sql-table" aria-label="Isi tabel students"></table></div>
+    <details class="tool-note"><summary><strong>Sintaks yang didukung</strong></summary>
+<pre class="code-block is-wrap">SELECT kolom1, kolom2 | * FROM students [WHERE kondisi] [ORDER BY kolom [ASC|DESC]];
+INSERT INTO students (name, class, age) VALUES ('Fajar', 'X MM', 16);
+UPDATE students SET kolom = nilai [, ...] [WHERE kondisi];
+DELETE FROM students [WHERE kondisi];
+
+Kondisi: =, !=, &lt;&gt;, &lt;, &gt;, &lt;=, &gt;=, LIKE 'A%', IS NULL, AND, OR, ( )
+Teks memakai tanda kutip tunggal. Angka ditulis tanpa kutip.</pre></details>
+    <p class="disclaimer">Ini adalah simulasi JavaScript di browser, bukan database server sungguhan. Data kembali ke kondisi awal setiap halaman dimuat ulang.</p>
+  </section>
+</section>
+
+<section class="container section" aria-labelledby="band-title">
+  <div class="band">
+    <div><h2 id="band-title">Learning by Doing.</h2><p>Eksplorasi, praktik, dan pahami database lebih dalam. Sudah siap menguji hasilnya?</p></div>
+    <img src="assets/images/db-stack.svg" alt="" width="140" height="120">
+    <a class="btn btn-light" href="quiz.html">Take the Quiz →</a>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand"><span class="logo logo-light">DB.</span><p>Know Your Data. Understand the Structure.</p></div>
+    <nav class="footer-nav" aria-label="Footer"><ul><li><a href="index.html">Home</a></li><li><a href="materials.html">Learn</a></li><li><a href="playground.html">Playground</a></li><li><a href="quiz.html">Quiz</a></li><li><a href="about.html">About</a></li></ul></nav>
+    <p class="copyright">© 2026 DB. Database Learning Project.</p>
+  </div>
+</footer>
+<script src="js/main.js" defer></script>
+<script src="js/playground.js" defer></script>
+</body>
+</html>

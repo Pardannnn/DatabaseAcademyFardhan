@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" width="320" height="220" role="img" aria-label="Ilustrasi buku terbuka">
+<ellipse cx="160" cy="196" rx="130" ry="12" fill="#000" opacity=".18"/>
+<path d="M160 70C120 48 66 48 22 64V176C66 160 120 162 160 186C200 162 254 160 298 176V64C254 48 200 48 160 70Z" fill="#A66B70"/>
+<path d="M160 62C120 40 70 40 30 55V168C70 153 120 153 160 178Z" fill="#F6EFE6" stroke="#C6A77B" stroke-width="1.5"/>
+<path d="M160 62C200 40 250 40 290 55V168C250 153 200 153 160 178Z" fill="#E9DFD2" stroke="#C6A77B" stroke-width="1.5"/>
+<g stroke="#C6A77B" stroke-width="3" stroke-linecap="round" fill="none"><path d="M52 78c28-8 56-6 84 4M52 96c28-8 56-6 84 4M52 114c28-8 56-6 84 4M52 132c28-8 40-6 60 0"/><path d="M184 82c28-10 56-12 84-4M184 100c28-10 56-12 84-4M184 118c28-10 56-12 84-4"/></g>
+<path d="M232 44v52l10-9 10 9V48z" fill="#C6A77B"/>
+</svg>

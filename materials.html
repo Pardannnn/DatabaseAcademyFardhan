@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Learn — DB. Database Learning Platform</title>
+<meta name="description" content="Delapan modul belajar database untuk pemula: dari pengertian database, DBMS, tabel, key, relasi, ERD, sampai dasar SQL.">
+<meta name="theme-color" content="#512B36">
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&amp;family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container nav">
+    <a class="logo" href="index.html" aria-label="DB. — Home">DB.</a>
+    <nav class="nav-menu" id="primary-nav" aria-label="Primary">
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li><li><a href="materials.html" aria-current="page">Learn</a></li><li><a href="playground.html">Playground</a></li><li><a href="quiz.html">Quiz</a></li><li><a href="about.html">About</a></li>
+        <li class="nav-cta-li"><a class="btn" href="materials.html#module-1">Get Started</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" type="button" data-search-open aria-label="Search"><img src="assets/icons/search.svg" alt="" width="18" height="18"></button>
+      <a class="btn btn-sm nav-cta" href="materials.html#module-1">Get Started</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+
+<div id="list-view">
+  <div class="container">
+    <section class="page-hero" aria-labelledby="learn-title">
+      <div>
+        <span class="eyebrow">LEARNING MODULES</span>
+        <h1 id="learn-title">Master Database Concepts.</h1>
+        <p>Pelajari database secara runtut dan mudah dipahami, dari konsep dasar sampai operasi SQL.</p>
+      </div>
+      <img src="assets/images/book.svg" alt="Ilustrasi buku terbuka" width="320" height="220">
+    </section>
+  </div>
+  <section class="container section" aria-labelledby="mod-list-title">
+    <h2 id="mod-list-title" class="sr-only">All learning modules</h2>
+    <div class="module-grid" id="module-grid"></div>
+    <noscript><p class="msg">Halaman ini memerlukan JavaScript untuk menampilkan modul. Aktifkan JavaScript di browser kamu.</p></noscript>
+  </section>
+  <section class="container section" id="journey" aria-labelledby="journey-title">
+    <div class="panel journey">
+      <div class="journey-top">
+        <div><h2 id="journey-title">Learning Journey</h2><p>Ikuti pembelajaran secara bertahap untuk memahami database dengan lebih baik.</p></div>
+        <span class="journey-count" id="journey-count" aria-live="polite">0 / 8 Modules Completed</span>
+      </div>
+      <div class="journey-bar" role="progressbar" aria-label="Progress belajar" aria-valuemin="0" aria-valuemax="8" aria-valuenow="0" id="journey-bar"><span></span></div>
+      <div class="journey-actions">
+        <a class="btn" id="journey-continue" href="#module-1">Continue Learning →</a>
+        <button class="btn btn-outline" type="button" id="journey-reset">Reset Progress</button>
+      </div>
+    </div>
+  </section>
+</div>
+
+<div id="module-view" hidden>
+  <div class="container module-layout">
+    <aside class="module-sidebar" aria-label="Navigasi modul">
+      <a class="back-link" href="materials.html">← All Modules</a>
+      <ol class="module-steps" id="module-steps"></ol>
+    </aside>
+    <article class="module-article" id="module-article" tabindex="-1"></article>
+  </div>
+</div>
+
+</main>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand"><span class="logo logo-light">DB.</span><p>Know Your Data. Understand the Structure.</p></div>
+    <nav class="footer-nav" aria-label="Footer"><ul><li><a href="index.html">Home</a></li><li><a href="materials.html">Learn</a></li><li><a href="playground.html">Playground</a></li><li><a href="quiz.html">Quiz</a></li><li><a href="about.html">About</a></li></ul></nav>
+    <p class="copyright">© 2026 DB. Database Learning Project.</p>
+  </div>
+</footer>
+<script src="js/main.js" defer></script>
+<script src="js/materials.js" defer></script>
+</body>
+</html>

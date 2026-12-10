@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 400" width="480" height="400" role="img" aria-label="Ilustrasi tumpukan database dengan tabel dan garis hubungan antardata">
+<defs>
+<g id="tbl"><rect width="120" height="84" rx="8" fill="#F6EFE6" stroke="#A66B70" stroke-width="1.5"/><path d="M0 8a8 8 0 0 1 8-8h104a8 8 0 0 1 8 8v10H0z" fill="#A66B70"/><circle cx="11" cy="9" r="2.5" fill="#F6EFE6"/><circle cx="19" cy="9" r="2.5" fill="#F6EFE6"/><g stroke="#C6A77B" stroke-width="3.5" stroke-linecap="round"><path d="M12 34h26M52 34h56M12 50h26M52 50h44M12 66h26M52 66h50"/></g></g>
+</defs>
+<ellipse cx="240" cy="364" rx="120" ry="14" fill="#292326" opacity=".12"/>
+<g fill="none" stroke="#A66B70" stroke-width="1.6" stroke-dasharray="4 5">
+<path d="M160 56C220 8 270 8 330 48"/><path d="M160 92Q205 96 172 150"/><path d="M330 74Q290 82 308 140"/><path d="M340 312Q316 300 308 262"/><path d="M150 322Q178 318 172 272"/>
+</g>
+<g fill="#C6A77B"><circle cx="160" cy="56" r="4"/><circle cx="330" cy="48" r="4"/><circle cx="172" cy="150" r="4"/><circle cx="308" cy="140" r="4"/><circle cx="308" cy="262" r="4"/><circle cx="172" cy="272" r="4"/></g>
+<use href="#tbl" x="40" y="40"/><use href="#tbl" x="330" y="30"/><use href="#tbl" x="340" y="270"/><use href="#tbl" x="30" y="280"/>
+<g stroke="#C6A77B" stroke-width="1.5">
+<g><path d="M170 288v44a70 20 0 0 0 140 0v-44z" fill="#512B36"/><ellipse cx="240" cy="288" rx="70" ry="20" fill="#6B3A47"/><path d="M170 310a70 20 0 0 0 140 0" fill="none" opacity=".8"/></g>
+<g><path d="M170 232v44a70 20 0 0 0 140 0v-44z" fill="#512B36"/><ellipse cx="240" cy="232" rx="70" ry="20" fill="#6B3A47"/><path d="M170 254a70 20 0 0 0 140 0" fill="none" opacity=".8"/></g>
+<g><path d="M170 176v44a70 20 0 0 0 140 0v-44z" fill="#512B36"/><ellipse cx="240" cy="176" rx="70" ry="20" fill="#6B3A47"/><path d="M170 198a70 20 0 0 0 140 0" fill="none" opacity=".8"/></g>
+<g><path d="M170 120v44a70 20 0 0 0 140 0v-44z" fill="#512B36"/><ellipse cx="240" cy="120" rx="70" ry="20" fill="#7A4452"/><path d="M170 142a70 20 0 0 0 140 0" fill="none" opacity=".8"/></g>
+</g>
+</svg>
