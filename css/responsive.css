@@ -1,0 +1,120 @@
+/* ==========================================================
+   Lumbung — responsive.css
+   style.css and components.css are the phone layout. This file adds
+   layout for wider screens (min-width), then input and preference
+   queries (hover, pointer, reduced motion, forced colours).
+   Breakpoints: 600 (large phone) · 768 (tablet) · 960 (desktop nav) · 1100 (wide)
+   The desktop breakpoint (960) is mirrored in js/main.js.
+   ========================================================== */
+
+/* ---------- 600px: large phones and small tablets ---------- */
+@media (min-width: 600px) {
+  .data-table { --cell-x: .9rem; }
+  .form-row .field { flex: 0 1 auto; }
+  .form-row .input { width: auto; }
+  .form-row .input-sm { width: 6rem; }
+  .form-row .input-md { width: 8.5rem; }
+  .btn-row .btn { flex: 0 0 auto; }
+  .feature-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .module-card { grid-template-columns: 2.25rem minmax(0, 1fr) auto; align-items: center; }
+  .module-card .status { grid-column: 3; margin: 0; }
+  .tool-tab { flex-direction: row; align-items: center; gap: .85rem; padding: .85rem 1rem; }
+  .tool-tab-desc { display: block; }
+  .tool-cols { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .explain-row { grid-template-columns: 8rem minmax(0, 1.1fr) minmax(0, 1.4fr); align-items: baseline; }
+  .quiz-actions .btn { flex: 0 0 auto; }
+  .progress-card .btn { flex: 0 0 auto; }
+}
+
+/* ---------- 768px: tablets ---------- */
+@media (min-width: 768px) {
+  .about-head { grid-template-columns: minmax(0, 1fr) auto; }
+  .about-block { grid-template-columns: 12rem minmax(0, 1fr); gap: var(--sp-6); }
+  .split { grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: var(--sp-7); }
+  .index-row { grid-template-columns: 3.5rem minmax(0, 1fr) minmax(0, 1.25fr) 2rem; grid-template-areas: "num title desc go"; align-items: center; padding-block: var(--sp-5); }
+  .index-desc { padding-right: var(--sp-4); }
+  .module-nav { grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; }
+  .module-nav .btn { width: auto; max-width: 100%; white-space: normal; }
+  .module-nav .btn:last-child { justify-self: end; text-align: right; justify-content: flex-end; }
+  .module-nav .btn-done { justify-content: center; text-align: center; }
+  .page-head-split { grid-template-columns: minmax(0, 1fr) minmax(17rem, 22rem); align-items: end; gap: var(--sp-6); }
+}
+
+/* ---------- 960px: desktop navigation and two-column layouts ---------- */
+@media (min-width: 960px) {
+  :root { --header-h: 72px; }
+
+  /* Navigation */
+  .nav-toggle, .nav-cta-li { display: none; }
+  .nav-actions .nav-cta { display: inline-flex; }
+  .nav-menu { position: static; display: block; flex: 1; padding: 0; background: none; border: 0; box-shadow: none; }
+  .nav-links { flex-direction: row; justify-content: center; gap: var(--sp-6); }
+  .nav-links a { position: relative; min-height: 44px; padding-inline: 0; border-bottom: 0; font-size: var(--fs-sm); }
+  .nav-links a::after {
+    content: ""; position: absolute; left: 0; right: 0; bottom: 6px; height: 2px;
+    background: var(--rose); transform: scaleX(0); transform-origin: left; transition: transform var(--t-med) var(--ease);
+  }
+  .nav-links a:hover::after { transform: scaleX(1); }
+  .nav-links a[aria-current="page"] { padding-left: 0; box-shadow: none; }
+  .nav-links a[aria-current="page"]::after { height: 3px; background: var(--burgundy); transform: scaleX(1); }
+
+  /* Footer */
+  .footer-inner { grid-template-columns: minmax(0, 1.2fr) auto minmax(0, 1fr); align-items: center; gap: var(--sp-6); }
+  .footer-nav ul { margin-left: 0; }
+  .copyright { text-align: right; }
+
+  /* Home */
+  .hero { grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: var(--sp-7); }
+
+  /* Materials list */
+  .part { grid-template-columns: minmax(0, 15rem) minmax(0, 1fr); gap: var(--sp-6); padding-block: var(--sp-6); }
+
+  /* Reader */
+  .module-layout { grid-template-columns: 17rem minmax(0, 1fr); gap: var(--sp-7); padding-top: var(--sp-6); }
+  .module-sidebar { position: sticky; top: calc(var(--header-h) + 1rem); max-height: calc(100vh - var(--header-h) - 2rem); overflow-y: auto; overscroll-behavior: contain; }
+  .module-steps { display: grid; gap: 2px; margin: .25rem 0 0; padding: 0; overflow: visible; }
+  .module-steps a { white-space: normal; border-color: transparent; background: transparent; }
+  .module-steps a:hover { background: var(--sand-2); border-color: transparent; }
+  .module-steps a[aria-current="true"] { background: var(--burgundy); }
+  .module-toc { display: grid; margin: .15rem 0 .5rem; padding: 0 0 0 1.4rem; list-style: none; }
+  .module-toc button {
+    width: 100%; min-height: 36px; padding: .35rem .75rem; text-align: left; cursor: pointer;
+    font: 500 var(--fs-xs)/1.35 var(--font-body); color: var(--ink-soft);
+    background: none; border: 0; border-left: 2px solid var(--rule-strong);
+  }
+  .module-toc button:hover { color: var(--burgundy); }
+  .module-toc button[aria-current="true"] { color: var(--burgundy); font-weight: 700; border-left-color: var(--burgundy); }
+
+  /* Playground */
+  .tv-layout { grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); align-items: start; }
+  .rel-layout { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: var(--sp-6); }
+}
+
+/* ---------- 1100px: wide screens ---------- */
+@media (min-width: 1100px) {
+  .tool-tabs { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .module-layout { grid-template-columns: 18rem minmax(0, 1fr); }
+}
+
+/* ---------- Input and preference queries ---------- */
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .module-card:hover, .feature-list a:hover { transform: translateY(-2px); }
+}
+@media (hover: none) {
+  .quiz-hint { display: none; }
+}
+@media (pointer: coarse) {
+  .btn-sm, .chip, .btn-del, .input, .th-btn, .cell-btn { min-height: 44px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .001ms !important; animation-delay: 0s !important; animation-iteration-count: 1 !important;
+    transition-duration: .001ms !important; scroll-behavior: auto !important;
+  }
+}
+@media (forced-colors: active) {
+  .btn, .chip, .option, .tool-tab, .module-card, .input { border: 1.5px solid ButtonText; }
+  .chip[aria-pressed="true"], .tool-tab[aria-selected="true"], .option.is-correct, .module-steps a[aria-current="true"] { outline: 3px solid Highlight; outline-offset: -3px; }
+  .meter > span { forced-color-adjust: none; background: GrayText; }
+  .meter > .is-done, .meter > .is-ok { background: Highlight; }
+}

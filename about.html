@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tentang — Lumbung</title>
+<meta name="description" content="Kenapa Lumbung dibuat, untuk siapa, dan apa saja yang ada di dalamnya.">
+<meta name="theme-color" content="#E9DFD2">
+<meta name="color-scheme" content="light">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="id_ID">
+<meta property="og:site_name" content="Lumbung">
+<meta property="og:title" content="Tentang — Lumbung">
+<meta property="og:description" content="Kenapa Lumbung dibuat, untuk siapa, dan apa saja yang ada di dalamnya.">
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&amp;family=Figtree:wght@400;500;600&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Lompat ke konten</a>
+<header class="site-header">
+  <div class="container nav">
+    <a class="logo" href="index.html" aria-label="Lumbung — Beranda" translate="no"><img class="logo-mark" src="assets/icons/favicon.svg" alt="" width="28" height="28">Lumbung</a>
+    <nav class="nav-menu" id="primary-nav" aria-label="Utama">
+      <ul class="nav-links">
+        <li><a href="index.html">Beranda</a></li><li><a href="materials.html">Materi</a></li><li><a href="playground.html">Coba Langsung</a></li><li><a href="quiz.html">Kuis</a></li><li><a href="about.html" aria-current="page">Tentang</a></li>
+        <li class="nav-cta-li"><a class="btn" href="materials.html#module-1" data-continue="Lanjut modul {n}">Mulai belajar</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" type="button" data-search-open aria-label="Cari di Lumbung" aria-haspopup="dialog"><img src="assets/icons/search.svg" alt="" width="20" height="20"></button>
+      <a class="btn btn-sm nav-cta" href="materials.html#module-1" data-continue="Lanjut modul {n}">Mulai belajar</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Buka menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<header class="container page-head about-head">
+  <div>
+    <h1 id="about-title">Kenapa Lumbung ada</h1>
+    <p class="lead">Banyak siswa menyerah di database bukan karena sulit, tapi karena materinya cuma teks dan istilah. Lumbung dibuat supaya kamu bisa membaca sebentar, lalu langsung mencoba.</p>
+  </div>
+  <img class="about-art" src="assets/images/about-iso.svg" alt="" width="360" height="320">
+</header>
+
+<div class="container">
+  <section class="about-block" aria-labelledby="origin-title">
+    <p class="about-label">Asal nama</p>
+    <div class="about-body">
+      <h2 id="origin-title">Tempat menyimpan hasil panen</h2>
+      <p>Nama “Lumbung” diambil dari tempat orang menyimpan hasil panen supaya tertata dan mudah dicari lagi. Itu kurang lebih tugas database.</p>
+    </div>
+  </section>
+
+  <section class="about-block" aria-labelledby="who-title">
+    <p class="about-label">Untuk siapa</p>
+    <div class="about-body">
+      <h2 id="who-title">Siswa SMK dan siapa pun yang baru mulai</h2>
+      <p>Tidak perlu pengalaman coding. Modul 1 mulai dari pertanyaan paling dasar, yaitu apa bedanya data dan informasi, lalu naik pelan-pelan ke tabel, key, relasi, dan SQL.</p>
+    </div>
+  </section>
+
+  <section class="about-block" aria-labelledby="content-title">
+    <p class="about-label">Isi situs</p>
+    <div class="about-body">
+      <h2 id="content-title">Empat bagian, satu alur</h2>
+      <ul class="feature-list">
+        <li><a href="materials.html"><strong>Materi</strong><span>Delapan modul. Tiap modul punya tujuan belajar, contoh, dan satu soal latihan.</span></a></li>
+        <li><a href="playground.html"><strong>Coba Langsung</strong><span>Tabel, key, relasi, dan query SQL yang bisa kamu utak-atik.</span></a></li>
+        <li><a href="quiz.html"><strong>Kuis</strong><span>Pilihan ganda dengan pembahasan di setiap soal.</span></a></li>
+        <li><a href="materials.html#journey"><strong>Progres</strong><span>Tandai modul yang selesai, lanjutkan kapan saja.</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="about-block" aria-labelledby="limits-title">
+    <p class="about-label">Yang perlu diketahui</p>
+    <div class="about-body">
+      <h2 id="limits-title">Ini simulasi, bukan database sungguhan</h2>
+      <p>Semua alat di Coba Langsung berjalan sebagai JavaScript di browsermu. Tidak ada server database di belakangnya, jadi sintaks yang didukung terbatas pada hal-hal dasar. Untuk latihan lanjut, pasang MySQL, PostgreSQL, atau SQLite di komputermu.</p>
+      <p>Progres dan skor kuis hanya disimpan di browser ini. Ganti browser atau hapus data situs, dan progresnya ikut hilang.</p>
+    </div>
+  </section>
+</div>
+
+<section class="container closer" aria-labelledby="cta-title">
+  <div>
+    <h2 id="cta-title">Siap mulai?</h2>
+    <p>Modul 1 hanya butuh sekitar sepuluh menit.</p>
+  </div>
+  <a class="btn" href="materials.html#module-1">Buka modul 1</a>
+</section>
+</main>
+<footer class="site-footer on-dark">
+  <div class="container footer-inner">
+    <div class="footer-brand"><span class="logo logo-light" translate="no"><img class="logo-mark" src="assets/icons/favicon.svg" alt="" width="28" height="28">Lumbung</span><p>Belajar basis data, satu tabel demi satu tabel.</p></div>
+    <nav class="footer-nav" aria-label="Footer"><ul><li><a href="index.html">Beranda</a></li><li><a href="materials.html">Materi</a></li><li><a href="playground.html">Coba Langsung</a></li><li><a href="quiz.html">Kuis</a></li><li><a href="about.html">Tentang</a></li></ul></nav>
+    <p class="copyright">© 2026 Lumbung. Proyek belajar basis data.</p>
+  </div>
+</footer>
+<script src="js/main.js" defer></script>
+</body>
+</html>

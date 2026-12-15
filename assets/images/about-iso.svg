@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 320" width="360" height="320" role="img" aria-label="Ilustrasi isometrik database dengan balok data di atas platform">
+<polygon points="180,176 336,246 180,316 24,246" fill="#292326" opacity=".1"/>
+<polygon points="180,160 336,230 180,300 24,230" fill="#F6EFE6" stroke="#A66B70" stroke-width="1.5"/>
+<polygon points="24,230 180,300 180,312 24,242" fill="#A66B70"/><polygon points="336,230 180,300 180,312 336,242" fill="#512B36"/>
+<g stroke="#C6A77B" stroke-width="1.4">
+<g><path d="M126 178v28a54 16 0 0 0 108 0v-28z" fill="#512B36"/><ellipse cx="180" cy="178" rx="54" ry="16" fill="#6B3A47"/></g>
+<g><path d="M126 138v28a54 16 0 0 0 108 0v-28z" fill="#512B36"/><ellipse cx="180" cy="138" rx="54" ry="16" fill="#6B3A47"/></g>
+<g><path d="M126 98v28a54 16 0 0 0 108 0V98z" fill="#512B36"/><ellipse cx="180" cy="98" rx="54" ry="16" fill="#7A4452"/></g>
+</g>
+<g stroke="#512B36" stroke-width="1"><polygon points="272,196 302,211 272,226 242,211" fill="#C6A77B"/><polygon points="242,211 272,226 272,258 242,243" fill="#A66B70"/><polygon points="272,226 302,211 302,243 272,258" fill="#512B36"/></g>
+<g stroke="#512B36" stroke-width="1"><polygon points="90,226 118,240 90,254 62,240" fill="#C6A77B"/><polygon points="62,240 90,254 90,282 62,268" fill="#A66B70"/><polygon points="90,254 118,240 118,268 90,282" fill="#512B36"/></g>
+</svg>
